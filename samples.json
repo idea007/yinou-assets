@@ -1,0 +1,34 @@
+{
+  "Vita.vrm": {
+    "sourceSha256": "f2bf78f28a24e2f75f5ca0b6c3b646654c394e4b03592dfaa0d0633ef0972b4d",
+    "sha256": "bf57a8daef101dd8bf9b71c24745e74be14f69c3a5b3acbc29b9431339ce700c",
+    "vertices": 18681,
+    "triangles": 26130,
+    "sourceDraws": 82,
+    "draws": 16
+  },
+  "校服 Vivi.vrm": {
+    "sourceSha256": "e11218a7e536b3f0994addf4443e1c6dc21ebab8a946ac9d846ad0ce6376f6c5",
+    "sha256": "0176ef094e64d82f39790fd22a008218727a6aa3eb90fba661c7667dbc71bbc7",
+    "vertices": 19297,
+    "triangles": 26471,
+    "sourceDraws": 97,
+    "draws": 18
+  },
+  "校服 Victoria.vrm": {
+    "sourceSha256": "8d9eadcb8883ea028257178e7406a2fd2d05b4bc30fe96ef0d6091f006277186",
+    "sha256": "15e09b70ab6132383a84579aa77bf9d0df1f04e30d2631ae2805e43eb3e62c29",
+    "vertices": 21680,
+    "triangles": 29565,
+    "sourceDraws": 79,
+    "draws": 18
+  },
+  "校服 Shibu.vrm": {
+    "sourceSha256": "7abf4743df827285dafde1d0eccb6b76347228970af7fcafdd2e34ec75650ed9",
+    "sha256": "e17c70388f560e23d1a65ddaf9a8dba94374a1fcc4f190555abd71a39ea68934",
+    "vertices": 25152,
+    "triangles": 34395,
+    "sourceDraws": 65,
+    "draws": 17
+  }
+}

@@ -1,0 +1,590 @@
+{
+  "base": "https://github.com/idea007/yinou-assets/releases/download/assets-v1/",
+  "items": {
+    "music/elise.mp3": {
+      "file": "elise.mp3",
+      "size": 2001073,
+      "sha256": "9a77dfe4691efdc2af97051d4b6e5fabef75c76aeecc09193d76dec83de251e0"
+    },
+    "music/nocturne-9-2.mp3": {
+      "file": "nocturne-9-2.mp3",
+      "size": 3296866,
+      "sha256": "c28d38b070b4eb143f66ce66cb4fe4e333e2ed00b2856f4db552dff9e8a35dad"
+    },
+    "music/moonlight-sonata.mp3": {
+      "file": "moonlight-sonata.mp3",
+      "size": 3111092,
+      "sha256": "15d20e4fec04b808e97423b63aad718c38e0202c9d9ecfbece6b528ca76f1230"
+    },
+    "music/nocturne-b49.mp3": {
+      "file": "nocturne-b49.mp3",
+      "size": 2693102,
+      "sha256": "0359a0106e735689616d03e20c6dacc9e0755f777ac704ed3d933eccf853910a"
+    },
+    "music/spring-song.mp3": {
+      "file": "spring-song.mp3",
+      "size": 2041656,
+      "sha256": "c6b4ff5fa3632b7e2af51ed2562709d8c5e94ea2518ef71154f3cb8b627b2612"
+    },
+    "music/minute-waltz.mp3": {
+      "file": "minute-waltz.mp3",
+      "size": 1405902,
+      "sha256": "d3c2e7323e291870592f324c197f2b0d1a6ef706aefeda0934bad7438ef430ce"
+    },
+    "music/minuet.mp3": {
+      "file": "minuet.mp3",
+      "size": 345927,
+      "sha256": "a9f408abe8a3802e63e054b80fe6a66cd0f2c026c5f8e5eb3f9c27fc303171e8"
+    },
+    "music/berceuse.mp3": {
+      "file": "berceuse.mp3",
+      "size": 4247250,
+      "sha256": "7a744bad789cedda7438f7ae85b0c06e3173ea28bd19a098b8c43b6b05a72594"
+    },
+    "music/waltz-64-2.mp3": {
+      "file": "waltz-64-2.mp3",
+      "size": 2877574,
+      "sha256": "0d77d1d0ddbadafaa9ed0fcaff71e7c10f5d4c4fe3d7377ad7f3f51fb0afef50"
+    },
+    "music/gnossienne.mp3": {
+      "file": "gnossienne.mp3",
+      "size": 2723517,
+      "sha256": "5275d32e6968d5553c6b3f0384b506538d910f82776b2ea0c7fb18d16793941d"
+    },
+    "music/prelude-b.mp3": {
+      "file": "prelude-b.mp3",
+      "size": 3456347,
+      "sha256": "ec7d18d29932a60475b11cbd108195b8e076ea7fe20624301be59731812e364b"
+    },
+    "music/nocturne-15-3.mp3": {
+      "file": "nocturne-15-3.mp3",
+      "size": 2645006,
+      "sha256": "c449a541915ce87d8f01594cf8167c2753de8ed82b0204407ed5108ed51092e6"
+    },
+    "music/gymnopedie-no-1.mp3": {
+      "file": "gymnopedie-no-1.mp3",
+      "size": 2179229,
+      "sha256": "ce4084aafc7ca731ecd2e58e080125fd05dd128f8be6feb19c5faa7c02b4eb8f"
+    },
+    "music/gymnopedie-no-2.mp3": {
+      "file": "gymnopedie-no-2.mp3",
+      "size": 1809726,
+      "sha256": "8eeafef960c96de0c27940b2a9fc0c977920f774ec89d8841f0106b924502b71"
+    },
+    "music/gymnopedie-no-3.mp3": {
+      "file": "gymnopedie-no-3.mp3",
+      "size": 1659964,
+      "sha256": "1f3ce4518e7d1e497baed59d1bb2d3293c6df6ebe9b45001965d334e7aada15f"
+    },
+    "music/prelude-in-c-bwv-846.mp3": {
+      "file": "prelude-in-c-bwv-846.mp3",
+      "size": 2138635,
+      "sha256": "2cea3824cafdf0ac7397a20d0b62968fdd6777a2cb6b7c07098ed28b32a9c97a"
+    },
+    "music/water-droplets-on-the-river.mp3": {
+      "file": "water-droplets-on-the-river.mp3",
+      "size": 1275660,
+      "sha256": "c57cb80e76483130dbf9349e17ecf9b83923ac0988c95efc9606d7246ffe6a38"
+    },
+    "music/friday-morning.mp3": {
+      "file": "friday-morning.mp3",
+      "size": 2533473,
+      "sha256": "0066d8ddffffdda525c6930f3fb5b8428ca37ce9021f0d96663357ee4156c2f4"
+    },
+    "music/clear-waters.mp3": {
+      "file": "clear-waters.mp3",
+      "size": 1466930,
+      "sha256": "a1bd57dd92170a599558d1dac038a4be1f680d70d62d6d80f929679b48253d7f"
+    },
+    "music/continue-life.mp3": {
+      "file": "continue-life.mp3",
+      "size": 1362388,
+      "sha256": "e7ba58d9d595e4706fb5b75ebcd3f0751863fa33ed51c80356248538ec55081f"
+    },
+    "music/spring.mp3": {
+      "file": "spring.mp3",
+      "size": 3449676,
+      "sha256": "60eda3c75b36ff2cbf4370fcddddb006ef94ff6d2732f4a19c6a208321569faa"
+    },
+    "music/le-cygne.mp3": {
+      "file": "le-cygne.mp3",
+      "size": 2367132,
+      "sha256": "a939bf81489346ad54201a7aead236c959905737751b42a23d6c8ebd897673c9"
+    },
+    "music/morning-mood.mp3": {
+      "file": "morning-mood.mp3",
+      "size": 3229375,
+      "sha256": "779f166cca8d4250ebe73b42090d95c1ad6af56f78bf1df41ac670d33077fd2f"
+    },
+    "music/wedding-march.mp3": {
+      "file": "wedding-march.mp3",
+      "size": 2595377,
+      "sha256": "6bc94d1a0824b8c14c3ad8cc8cf6177c400008f18f3daee49b3ebe79873e3bf4"
+    },
+    "music/winter.mp3": {
+      "file": "winter.mp3",
+      "size": 3310382,
+      "sha256": "0ef0d89f0dcbdcf8ac87a26f333ba74c29b9b736d8e7df532b90e6bbea0b5bfb"
+    },
+    "music/toreador.mp3": {
+      "file": "toreador.mp3",
+      "size": 2323405,
+      "sha256": "9953452a56aaeb688ba55585381163e66cdcfdf25a93558e596ddca80630af55"
+    },
+    "music/air-g.mp3": {
+      "file": "air-g.mp3",
+      "size": 2893194,
+      "sha256": "c975350f727caea3a17cfd824c5f7d84b640df4c3c92a21f6639b7c7feda83b1"
+    },
+    "music/cello-suite-1-in-g-prelude.mp3": {
+      "file": "cello-suite-1-in-g-prelude.mp3",
+      "size": 2042040,
+      "sha256": "2a4a5acc0617bd5569d67a2efd0d0d344bfe0df05e137cadac27dcb77cdce50a"
+    },
+    "music/habanera.mp3": {
+      "file": "habanera.mp3",
+      "size": 3574322,
+      "sha256": "3ad0897270861aa24c75d2852418fa91f898f93f4465a792298cb13ca0cb4ed3"
+    },
+    "music/hall-of-the-mountain-king.mp3": {
+      "file": "hall-of-the-mountain-king.mp3",
+      "size": 2127506,
+      "sha256": "cfe4e1b66b696dfae341b023c88a7988360738559bc01614a73deec3e0ff69ba"
+    },
+    "music/brandenburg-concerto-no-4.mp3": {
+      "file": "brandenburg-concerto-no-4.mp3",
+      "size": 7037289,
+      "sha256": "25bcfb4deff04c00b8a16144c183ccd578bc0cd8edc838e3a54e8f2ae3bec925"
+    },
+    "music/wagner-bridal-chorus.mp3": {
+      "file": "wagner-bridal-chorus.mp3",
+      "size": 2223208,
+      "sha256": "b253d933696cd7fc14ba35e3a932e520ee2e20894ca139c73316e238f9a926e2"
+    },
+    "music/toccata-and-fugue-in-d-minor.mp3": {
+      "file": "toccata-and-fugue-in-d-minor.mp3",
+      "size": 8125564,
+      "sha256": "29b04325d9e7030eff65a0eb61cbb7fdf4d4874e5eb86ebf9da62c353191d052"
+    },
+    "music/aquarium.mp3": {
+      "file": "aquarium.mp3",
+      "size": 2238186,
+      "sha256": "60d55fe3c64eac1bd515428032503079a58263ad5f199c5c166cd4fcf467fdcd"
+    },
+    "music/divertissement-pizzicato.mp3": {
+      "file": "divertissement-pizzicato.mp3",
+      "size": 1005984,
+      "sha256": "23b4b7211c94b77b8570b0883cc6df466e2725c2c40db4e35750887b0ee38298"
+    },
+    "music/tad-a-cup-of-tea.mp3": {
+      "file": "tad-a-cup-of-tea.mp3",
+      "size": 2071394,
+      "sha256": "952f1ea823317bbeafb3171000d0fd5ac7b26f2877c25428600e189cfe504cd7"
+    },
+    "music/tad-cue.mp3": {
+      "file": "tad-cue.mp3",
+      "size": 1907779,
+      "sha256": "7bd7db84ab9cb3142c569e09bcbdeb1d3d3aec13ed019b77f40187d57e9bf4fa"
+    },
+    "music/tad-bartender.mp3": {
+      "file": "tad-bartender.mp3",
+      "size": 3360098,
+      "sha256": "a87e0d8cb48ccae9282e39b3da971d4a947af5ede8c44a9429cf1df6902b9145"
+    },
+    "music/tad-cat-caffe.mp3": {
+      "file": "tad-cat-caffe.mp3",
+      "size": 2097959,
+      "sha256": "65a7c8229a6df31e68a36f3d40fd943f7b2b188f518a625ea5a153a7b9646f1a"
+    },
+    "music/tad-rainy-forest.mp3": {
+      "file": "tad-rainy-forest.mp3",
+      "size": 1221178,
+      "sha256": "598d70843058b1b066574ee84d12da938ab5c4968e3e3f72035b05f7fb8d9b27"
+    },
+    "music/tad-countryside.mp3": {
+      "file": "tad-countryside.mp3",
+      "size": 1121230,
+      "sha256": "13dcb5905ea8ea764d5e55bd44856fc674d3b7520e02dff894d262885de1674d"
+    },
+    "music/tad-oceanside.mp3": {
+      "file": "tad-oceanside.mp3",
+      "size": 1496669,
+      "sha256": "3a879c7bdfac8649e30a358c04627eb2b22049436741d4d944726d0d13131ff8"
+    },
+    "music/tad-florist.mp3": {
+      "file": "tad-florist.mp3",
+      "size": 1562951,
+      "sha256": "37da140547ae872041b7e32771d471d8e4b3603b17a9ebb30c524d3c60325a92"
+    },
+    "music/tad-morning-rain.mp3": {
+      "file": "tad-morning-rain.mp3",
+      "size": 994936,
+      "sha256": "0f14089d8422c975fa2418ceff376a998623bd6632adc33aeb066c62c6a0138e"
+    },
+    "music/hol-first-snow.mp3": {
+      "file": "hol-first-snow.mp3",
+      "size": 2173514,
+      "sha256": "c3c45d2d17a3260ebfba8d617936b91998518974d5876ef1832b8d109c0f28f6"
+    },
+    "music/hol-windows-down.mp3": {
+      "file": "hol-windows-down.mp3",
+      "size": 2707601,
+      "sha256": "49c7e520235690e49b5bba9c70b86bb2d996c33b4d6bb690022ccaf3975ac1b1"
+    },
+    "music/hol-everything-you-ever-dreamed.mp3": {
+      "file": "hol-everything-you-ever-dreamed.mp3",
+      "size": 3425470,
+      "sha256": "d5ccd979bc77f117504cff723cd43b1d096ccf0a9fb8ad0f2f83a942c1da9b10"
+    },
+    "music/hol-keeping-cool.mp3": {
+      "file": "hol-keeping-cool.mp3",
+      "size": 1803778,
+      "sha256": "bad74b634bab61b6869e0c39100b21a0d47a3da0006707bfc9fbd1e07900ed4b"
+    },
+    "music/hol-laundry-on-the-wire.mp3": {
+      "file": "hol-laundry-on-the-wire.mp3",
+      "size": 2216644,
+      "sha256": "e8da45e53b11e69dd4480879d83b7442cc4bc271b3425826a052272bf532b7d8"
+    },
+    "music/hol-snow-drift.mp3": {
+      "file": "hol-snow-drift.mp3",
+      "size": 2143540,
+      "sha256": "068044d3ee9ef7c14ccd049dad977b360ecfc42f405f467d9c21ac97df0217ab"
+    },
+    "music/the-entertainer.mp3": {
+      "file": "the-entertainer.mp3",
+      "size": 2768260,
+      "sha256": "4f08fa70bd198f3e6b0f3bd0cd61fe6a47aa8f1f2b4592ec7bee77e2e6f46a21"
+    },
+    "music/maple-leaf-rag.mp3": {
+      "file": "maple-leaf-rag.mp3",
+      "size": 2586283,
+      "sha256": "b591c61c5119e2be3e40669a9836c90fe1c6972c66df6ce1aeed9170c803c7d7"
+    },
+    "music/local-forecast-elevator.mp3": {
+      "file": "local-forecast-elevator.mp3",
+      "size": 3148362,
+      "sha256": "b18858b2c174a9aef163cf1e67ee5a74a0ccc6803b51a1e2ac137d007f31859d"
+    },
+    "music/bossa-antigua.mp3": {
+      "file": "bossa-antigua.mp3",
+      "size": 4583109,
+      "sha256": "f85f3021607bf1657d4ac0e5a5573fce3fd986b948cf45210b979692165711ea"
+    },
+    "music/jazz-brunch.mp3": {
+      "file": "jazz-brunch.mp3",
+      "size": 5239552,
+      "sha256": "2853f27211903213244d1e3212907991edbe79e64927965fc7e8939680027b52"
+    },
+    "music/hep-cats.mp3": {
+      "file": "hep-cats.mp3",
+      "size": 4313360,
+      "sha256": "fb870a1a998a71ee3bbe1998b5f0ec90c28a1cdf0bea80e2cc006ee836473caa"
+    },
+    "music/george-street-shuffle.mp3": {
+      "file": "george-street-shuffle.mp3",
+      "size": 4532244,
+      "sha256": "4f07e112e8707b013585a24794db51dcca5692129f1b70604686cdfab2a5044f"
+    },
+    "music/backbay-lounge.mp3": {
+      "file": "backbay-lounge.mp3",
+      "size": 4212806,
+      "sha256": "792604a7996d78666661832f688295307c38812debed0b091060e3f09e10cd0c"
+    },
+    "music/hot-swing.mp3": {
+      "file": "hot-swing.mp3",
+      "size": 717812,
+      "sha256": "a6919cc305e2fba89b72561d3b432ceab7e64c128babe7cd20a8414feedff824"
+    },
+    "music/night-on-the-docks-sax.mp3": {
+      "file": "night-on-the-docks-sax.mp3",
+      "size": 2078773,
+      "sha256": "e23212d4fddf71e4eee78a7fcb90df88cfdec0c8cc7208d5bb5eb370274b749c"
+    },
+    "music/liu-shui.mp3": {
+      "file": "liu-shui.mp3",
+      "size": 4393553,
+      "sha256": "222fd9e509d497df3d213f17c125138ee8fe084b6dca3feb98d121a8108d4327"
+    },
+    "music/ping-sha.mp3": {
+      "file": "ping-sha.mp3",
+      "size": 3659319,
+      "sha256": "09542f5b675ca5b78602fb825e0cd608b10d1556abfcaba3e8036175c14a9cb7"
+    },
+    "music/jasmine.mp3": {
+      "file": "jasmine.mp3",
+      "size": 1438866,
+      "sha256": "61e17330585e4d9f4f68a332821abd7b975ba940105b8d6f4e554a06fa32bc79"
+    },
+    "music/feng-qiu-huang.mp3": {
+      "file": "feng-qiu-huang.mp3",
+      "size": 1104046,
+      "sha256": "a8f303f624e49b94775c4fad6023191073e5011e7b82876aa12562436617b130"
+    },
+    "music/jiu-kuang.mp3": {
+      "file": "jiu-kuang.mp3",
+      "size": 1377266,
+      "sha256": "616ade9f15717044624ecce171518876d609d667c5e752284baccffa47454a40"
+    },
+    "music/qiu-feng.mp3": {
+      "file": "qiu-feng.mp3",
+      "size": 893824,
+      "sha256": "e9ccaa3a1126ed1d590d98ed075a414a58c000d014d92962ee5856636efc6eb3"
+    },
+    "music/pei-lan.mp3": {
+      "file": "pei-lan.mp3",
+      "size": 4185157,
+      "sha256": "6668bf7f579be99db66c7ad769d9605ea2042290528ca0b639566f03741e841f"
+    },
+    "music/kong-zi.mp3": {
+      "file": "kong-zi.mp3",
+      "size": 3000300,
+      "sha256": "224c7a744f3c10238dbfc61b98da028a5c53f7bef6760a1aa1af2ef310368c3f"
+    },
+    "music/shenyang.mp3": {
+      "file": "shenyang.mp3",
+      "size": 2355346,
+      "sha256": "ade1c43a316e35e6bc09cf07318c89e1c389b76b7fd86f985756d4d998f1b222"
+    },
+    "music/cattails.mp3": {
+      "file": "cattails.mp3",
+      "size": 2353965,
+      "sha256": "82eefc92a31ebddd5edc80a9061e8e3c1d1d63aa3a68795b2bf62b835eb0d854"
+    },
+    "music/cipher.mp3": {
+      "file": "cipher.mp3",
+      "size": 3621305,
+      "sha256": "be8fad5e31a3edc21dac0820b7f96eb5bb260659538112a20ab382a47055e185"
+    },
+    "music/pixelland.mp3": {
+      "file": "pixelland.mp3",
+      "size": 3047361,
+      "sha256": "da9751e635e09cdd0121e70ac9e67350673f7ea27ff1346a60ab94d4598a9946"
+    },
+    "music/digital-lemonade.mp3": {
+      "file": "digital-lemonade.mp3",
+      "size": 3283464,
+      "sha256": "57c0de5a34297912e591c624ee7a7b95b0f1ac45f3094c3d1f54964f2fc72474"
+    },
+    "music/cloud-dancer.mp3": {
+      "file": "cloud-dancer.mp3",
+      "size": 3915127,
+      "sha256": "d9d267e6a1b5ddb5c59c530f4db4825315f2fbd519a0a415f5cca6f153b10005"
+    },
+    "music/blippy-trance.mp3": {
+      "file": "blippy-trance.mp3",
+      "size": 1618026,
+      "sha256": "9fffdf2065cd5b7d9806058ae507936e5fab6caffdc07294143f81a93765eab8"
+    },
+    "music/bit-quest.mp3": {
+      "file": "bit-quest.mp3",
+      "size": 2793429,
+      "sha256": "fdeaefda2d2c2a8aa8732b040297eebd60a92584b7985f6ef8d5903b298cb697"
+    },
+    "music/electrodoodle.mp3": {
+      "file": "electrodoodle.mp3",
+      "size": 2122487,
+      "sha256": "ac4fb34d6bf97390104f35c71f02bfbbc116cb62c5222f454c2a870d903e2885"
+    },
+    "music/kawai-kitsune.mp3": {
+      "file": "kawai-kitsune.mp3",
+      "size": 3254711,
+      "sha256": "b5f4e3f4d0e365f58d1f8a1c3a72710af2f1561eea802101912d1811149bd85f"
+    },
+    "music/new-friendly.mp3": {
+      "file": "new-friendly.mp3",
+      "size": 3491917,
+      "sha256": "f5d15cc65a1b408e28d4be233f8bb64c90578d2cd4983101ea89cc107567f1d9"
+    },
+    "music/laser-groove.mp3": {
+      "file": "laser-groove.mp3",
+      "size": 2688422,
+      "sha256": "dce9cd40c6e2b4996a8d28b86a3d0d08a5b4b3950f83dc497c46526066fa0cea"
+    },
+    "music/ripples.mp3": {
+      "file": "ripples.mp3",
+      "size": 2532183,
+      "sha256": "7ac98cb8e5abf0fd5f9256b2a0f3fe202a55063842516af5996ef07c11f814e4"
+    },
+    "music/dream-culture.mp3": {
+      "file": "dream-culture.mp3",
+      "size": 3020048,
+      "sha256": "65d2e5b4ca8883636f261df0182e612c7d7665ec31970ad789c38d89a4c6d320"
+    },
+    "music/at-rest.mp3": {
+      "file": "at-rest.mp3",
+      "size": 2783801,
+      "sha256": "77492cae24e4519d290067cf6f49dfc835e07aecbfcc6f66fae32eeeeaf906b9"
+    },
+    "music/reawakening.mp3": {
+      "file": "reawakening.mp3",
+      "size": 2023503,
+      "sha256": "d956326d7fd17fa81cf2a620a403be7ad70978459b13484b459b550f79c31422"
+    },
+    "music/meditation-impromptu-02.mp3": {
+      "file": "meditation-impromptu-02.mp3",
+      "size": 2618554,
+      "sha256": "f4bb49ac9b9483762c38812c38d8073fcc05d4406d1021e0d978df9b7ef36209"
+    },
+    "music/winter-chimes.mp3": {
+      "file": "winter-chimes.mp3",
+      "size": 1742192,
+      "sha256": "c5e16662e53d17c43499f4574236b27f5df69e01fa3b1fe1903a8189526ad0ed"
+    },
+    "music/clean-soul.mp3": {
+      "file": "clean-soul.mp3",
+      "size": 3169845,
+      "sha256": "47dad63cc61b9a8697d6f8cdf2b203dcff8f3a56963f87d83c5855959ae4b5f6"
+    },
+    "music/dreamer.mp3": {
+      "file": "dreamer.mp3",
+      "size": 3538370,
+      "sha256": "718f707e6d9b65354916da23592e03571798114c80dea83660a14d95ee752789"
+    },
+    "music/healing.mp3": {
+      "file": "healing.mp3",
+      "size": 6700893,
+      "sha256": "ee306494f629631bd5f327ab03353c0aa01eb9a04229d1157a2e01b4d7285ae8"
+    },
+    "music/meditation-impromptu-01.mp3": {
+      "file": "meditation-impromptu-01.mp3",
+      "size": 2130033,
+      "sha256": "d7c4df9f0d616f6eda1be58032a09a19a5ff8d04cfa6e1d9df369d0a8a9f87ff"
+    },
+    "music/monkeys-spinning-monkeys.mp3": {
+      "file": "monkeys-spinning-monkeys.mp3",
+      "size": 1905978,
+      "sha256": "da2a4f995263a03bfc6a2a1dcf62d590ee5b0008feec1c1eedb09f7e1a2c86d5"
+    },
+    "music/sneaky-snitch.mp3": {
+      "file": "sneaky-snitch.mp3",
+      "size": 1953556,
+      "sha256": "e2c0ccce94c5154cbd7dfc422fe4cf8e925fa3534282d0a76628ce898af27973"
+    },
+    "music/fluffing-a-duck.mp3": {
+      "file": "fluffing-a-duck.mp3",
+      "size": 985982,
+      "sha256": "71fdc5fab3bc51f7690dfe02c8b131c1a0486de70787d2fc1bfaadf993b0b1a0"
+    },
+    "music/carefree.mp3": {
+      "file": "carefree.mp3",
+      "size": 3809802,
+      "sha256": "98eec933b5192f010b4b8c99e514e15c038664a5f108964b22201b7b7b2afd12"
+    },
+    "music/scheming-weasel.mp3": {
+      "file": "scheming-weasel.mp3",
+      "size": 1205811,
+      "sha256": "179669c653e90f888a7f79a15c6faabd4e39e39ce51053064c7c2fc6298e9bbc"
+    },
+    "music/the-builder.mp3": {
+      "file": "the-builder.mp3",
+      "size": 1888073,
+      "sha256": "e336b49d72a93ed7fa0192bc8bc40a87946b0d185e0cae8cee4a0e6e48d739da"
+    },
+    "music/investigations.mp3": {
+      "file": "investigations.mp3",
+      "size": 1129874,
+      "sha256": "ee7a894c6b1e298b69cf2434aeebb9276889e72bc5a925d2b019e20cc9eebe74"
+    },
+    "music/friendly-day.mp3": {
+      "file": "friendly-day.mp3",
+      "size": 893692,
+      "sha256": "fcc2bf387da87e31f3c90c37d39dfa19c3bb70cda4da0dd7aa86ffeeb63bc807"
+    },
+    "music/life-of-riley.mp3": {
+      "file": "life-of-riley.mp3",
+      "size": 4253462,
+      "sha256": "d0f2241a571e8fed014ec698647a608c38e50fb0d15ec82ed632c3a68b92a2c9"
+    },
+    "music/fun-in-a-bottle.mp3": {
+      "file": "fun-in-a-bottle.mp3",
+      "size": 1607237,
+      "sha256": "94bac7395461a8f2370a1ea5c94307fbd0f9cf3e1d19b56721ae012a21dfc8bb"
+    },
+    "ambience/white-noise.m4a": {
+      "file": "white-noise.m4a",
+      "size": 2663218,
+      "sha256": "f1f8aa9ae2547fc5990557c1d86b1055395e76b86cdb3b5bd9a57010a33d8257"
+    },
+    "ambience/pink-noise.m4a": {
+      "file": "pink-noise.m4a",
+      "size": 2506058,
+      "sha256": "bf29bea18ed30885547002c8ab21e1d182492f41556a2b318278901814f1ffb8"
+    },
+    "ambience/brown-noise.m4a": {
+      "file": "brown-noise.m4a",
+      "size": 2238688,
+      "sha256": "a9fe872f2f32ef79311066f1d169972da1410af84ec8e2747ff3385e87605485"
+    },
+    "ambience/rain.m4a": {
+      "file": "rain.m4a",
+      "size": 3502510,
+      "sha256": "83a829c7c415a226a51699bf242cacf7239e301893a28b3051fb3bcaeff5db51"
+    },
+    "ambience/waves.m4a": {
+      "file": "waves.m4a",
+      "size": 2874256,
+      "sha256": "4178c82382db477284bfd59543911e519a6af9c4c03c03c4fe9a1c3d0902583b"
+    },
+    "ambience/forest.m4a": {
+      "file": "forest.m4a",
+      "size": 4914392,
+      "sha256": "e9fb7952fb5dc13f45ded37e5cb6ea8339e1579ca522e4262bb0f1eb71801e6e"
+    },
+    "ambience/stream.m4a": {
+      "file": "stream.m4a",
+      "size": 3653115,
+      "sha256": "55925d96c53d1b8e53ffa27403e439055851936fce6ea319b8bad30e18b6abf8"
+    },
+    "ambience/birds.m4a": {
+      "file": "birds.m4a",
+      "size": 3195696,
+      "sha256": "3443510bccbad7186bb465a5d5455fcb36769dbc695e471b54bbfa47c24bbb71"
+    },
+    "ambience/summer-night.m4a": {
+      "file": "summer-night.m4a",
+      "size": 907702,
+      "sha256": "9b930ff82758bc80a6b452444c93d3499a33215f3d99ea480f189f7c2f857bd5"
+    },
+    "ambience/fan.m4a": {
+      "file": "fan.m4a",
+      "size": 1605884,
+      "sha256": "6ddeba35366d967900e4f8b1bfd5e0372ffb9259d23bf537b18a65c35c54c209"
+    },
+    "ambience/warm-piano.m4a": {
+      "file": "warm-piano.m4a",
+      "size": 2561279,
+      "sha256": "92afaad84d77ccf85cdc5605117fb77a4c9aba4498430ed3411713a50c422f91"
+    },
+    "ambience/acoustic-guitar.m4a": {
+      "file": "acoustic-guitar.m4a",
+      "size": 3048777,
+      "sha256": "0a40ae7a2a78befd65301792df170ec17f593c1d0ddc60039f289ae624db48e6"
+    },
+    "ambience/ambient-music.m4a": {
+      "file": "ambient-music.m4a",
+      "size": 3777566,
+      "sha256": "a4ba7802f9b715422e80a084b22a5f37085d29f52504ed6414d6761e9bfcd478"
+    },
+    "models/Vita.vrm": {
+      "file": "Vita.vrm",
+      "size": 14337336,
+      "sha256": "bf57a8daef101dd8bf9b71c24745e74be14f69c3a5b3acbc29b9431339ce700c"
+    },
+    "models/校服 Vivi.vrm": {
+      "file": "school-Vivi.vrm",
+      "size": 19559444,
+      "sha256": "0176ef094e64d82f39790fd22a008218727a6aa3eb90fba661c7667dbc71bbc7"
+    },
+    "models/校服 Victoria.vrm": {
+      "file": "school-Victoria.vrm",
+      "size": 17904988,
+      "sha256": "15e09b70ab6132383a84579aa77bf9d0df1f04e30d2631ae2805e43eb3e62c29"
+    },
+    "models/校服 Shibu.vrm": {
+      "file": "school-Shibu.vrm",
+      "size": 19479412,
+      "sha256": "e17c70388f560e23d1a65ddaf9a8dba94374a1fcc4f190555abd71a39ea68934"
+    }
+  }
+}
