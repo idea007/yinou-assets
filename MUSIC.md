@@ -1,10 +1,15 @@
 # 音乐舞台 · 新增曲目录音来源
 
-下表仅列本次新增的 100 首音乐，不含原有七首或用户导入的文件。每首的链接指向录音或曲谱来源。中文显示名包含便于查找的译名，外文标题和演奏者保留在表中。
+这里列出两首舞台曲目和首版的 100 首分类音乐。每首的链接指向录音或曲谱来源。中文显示名包含便于查找的译名，外文标题和演奏者保留在表中。
 
 - 录音经过音量调整和 MP3 转码，保留整曲。《凤求凰》提取自演奏视频的音轨。《茉莉花》依照 Wikitoro 公开的十九世纪版本重新编配和合成，公有领域标注仅指该曲谱。
 - PD 表示来源页面标为公有领域。CC0、CC BY 均链接到该条目选用的声明或许可。请保留原作者、来源、许可及修改说明。
 - Kevin MacLeod 的作品选自 [Incompetech 音乐库](https://incompetech.com/music/royalty-free/music.html)。[TAD](https://opengameart.org/content/lofi-compilation) 和 [HoliznaCC0](https://opengameart.org/content/lo-fi-and-chill-collection) 的作品取自各自发布的 CC0 合集。
+
+## 舞台曲目 · assets-v2
+
+- 《月光》 (`moon.mp3`) 选自德彪西《贝加莫组曲》。钢琴录音和 MIDI 由 [David O](https://davidomusic.net/clairdelune) 提供，演奏者允许自由使用、编辑和播放。音偶调整了录音的响度和结尾静音。
+- 《暖灯小步》 (`jazz.mp3`) 是音偶的原创爵士曲。钢琴使用《白键滑梯》中的采样，颤音琴、低音提琴和鼓由脚本合成。此版本保留原录音。
 
 ## 治愈钢琴
 

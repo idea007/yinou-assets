@@ -585,6 +585,18 @@
       "file": "school-Shibu.vrm",
       "size": 19479412,
       "sha256": "e17c70388f560e23d1a65ddaf9a8dba94374a1fcc4f190555abd71a39ea68934"
+    },
+    "moon.mp3": {
+      "file": "moon.mp3",
+      "size": 7431483,
+      "sha256": "92c1abc6c65995ec9298f59a071dd717b860bddda6540a3ca7586ea527650f99",
+      "base": "https://github.com/idea007/yinou-assets/releases/download/assets-v2/"
+    },
+    "jazz.mp3": {
+      "file": "jazz.mp3",
+      "size": 2368345,
+      "sha256": "69c5230844e7c62e749bd0af98e3e9550693848b07e3ec7f9c96303e4387e1a3",
+      "base": "https://github.com/idea007/yinou-assets/releases/download/assets-v2/"
     }
   }
 }
